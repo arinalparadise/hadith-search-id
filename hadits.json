@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "kitab": "Shahih Bukhari",
+    "nomor": 1,
+    "arab": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+    "terjemah": "Sesungguhnya amal perbuatan itu tergantung niatnya, dan setiap orang mendapatkan sesuai dengan apa yang ia niatkan.",
+    "derajat": "Shahih",
+    "kata_kunci": ["niat", "amal", "ikhlas"]
+  },
+  {
+    "id": 2,
+    "kitab": "Shahih Muslim",
+    "nomor": 55,
+    "arab": "الدِّينُ النَّصِيحَةُ",
+    "terjemah": "Agama itu adalah nasihat.",
+    "derajat": "Shahih",
+    "kata_kunci": ["nasihat", "agama"]
+  },
+  {
+    "id": 3,
+    "kitab": "Shahih Bukhari",
+    "nomor": 13,
+    "arab": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+    "terjemah": "Tidak sempurna iman salah seorang di antara kalian hingga ia mencintai untuk saudaranya apa yang ia cintai untuk dirinya sendiri.",
+    "derajat": "Shahih",
+    "kata_kunci": ["iman", "cinta", "saudara"]
+  },
+  {
+    "id": 4,
+    "kitab": "Shahih Muslim",
+    "nomor": 2564,
+    "arab": "لَا تَحَاسَدُوا، وَلَا تَنَاجَشُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَابَرُوا",
+    "terjemah": "Janganlah kalian saling dengki, saling menipu dalam jual beli, saling membenci, dan saling membelakangi.",
+    "derajat": "Shahih",
+    "kata_kunci": ["dengki", "hasad", "benci", "akhlak"]
+  },
+  {
+    "id": 5,
+    "kitab": "Sunan at-Tirmidzi",
+    "nomor": 2516,
+    "arab": "دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ",
+    "terjemah": "Tinggalkanlah yang meragukanmu menuju yang tidak meragukanmu.",
+    "derajat": "Hasan Shahih",
+    "kata_kunci": ["ragu", "syubhat", "wara"]
+  }
+]
